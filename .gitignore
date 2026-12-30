@@ -4,6 +4,7 @@ rust-core/target/
 
 # Android / Gradle build output
 .gradle/
+.kotlin/
 build/
 app/build/
 local.properties
@@ -26,6 +27,16 @@ app/src/main/jniLibs/
 .local/
 zig/
 zig-out/
+
+# Release signing material — NEVER commit keystores, passwords or backups
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.b64
+keystore.properties
+signing/
+secrets/
 
 # JVM crash logs
 hs_err_pid*.log

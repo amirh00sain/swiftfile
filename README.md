@@ -19,7 +19,7 @@ breadcrumbs, tonal `ListItem` rows, `ExtendedFloatingActionButton`, `ModalBottom
 | 📊 **Storage breakdown** | Bottom sheet with total size, per-category bars (Images, Videos, Audio, Documents, Archives, Apps, Code, Other), biggest folders and largest files |
 | 👁️ **Hidden files** | Toggle chip + overflow menu |
 | 🌙 **Theme** | Dynamic Material You colors (Android 12+), tonal light/dark fallback, system / light / dark switch |
-| 🚀 **CI** | GitHub Actions builds the Rust `.so` files with `cargo-ndk`, runs `cargo test`, builds the debug APK and uploads it as an artifact |
+| 🚀 **CI** | GitHub Actions tests the Rust core, builds the `.so` files with `cargo-ndk`, builds a **signed release APK** (when signing secrets are configured) and publishes a GitHub Release on `v*` tags |
 
 ## 🏗️ Architecture
 
@@ -70,9 +70,16 @@ Kotlin side: `CoreResult.Ok` / `CoreResult.Err(code, message)`.
 
 ### Option A — GitHub Actions (nothing to install)
 
-Push to `main` (or run **Build Debug APK** manually from the Actions tab).
+Push to `main` (or run **Build & Release APK** manually from the Actions tab).
 The workflow runs `cargo test`, cross-compiles `libswiftfile_core.so` for `arm64-v8a`, `armeabi-v7a` and `x86_64`,
-builds with `./gradlew assembleDebug` and attaches the APK as the **swiftfile-debug-apk** artifact.
+then builds the APK.
+
+- **Signed release:** when the repository secrets `SIGNING_KEYSTORE_BASE64`, `SIGNING_STORE_PASSWORD`,
+  `SIGNING_KEY_ALIAS` and `SIGNING_KEY_PASSWORD` are set, it runs `./gradlew assembleRelease`, verifies the
+  signature with `apksigner`, uploads the **swiftfile-release-apk** artifact and attaches the signed APK
+  (`SwiftFile-v<version>.apk`) to a GitHub Release. Pushing a tag `v<version>` publishes the Release;
+  a manual run with the *release* checkbox does the same.
+- **Fallback:** without those secrets it builds and uploads the debug APK (**swiftfile-debug-apk** artifact).
 
 ### Option B — Locally
 
@@ -90,7 +97,21 @@ cargo install cargo-ndk
 # 3. Build the APK
 ./gradlew assembleDebug
 # -> app/build/outputs/apk/debug/app-debug.apk
+
+# 4. Signed release build (optional) — create a git-ignored keystore.properties in the repo root:
+#    storeFile=/absolute/path/to/swiftfile-release.jks
+#    storePassword=***
+#    keyAlias=swiftfile
+#    keyPassword=***
+#    storeType=PKCS12
+#    ...or export SIGNING_KEYSTORE_PATH / SIGNING_STORE_PASSWORD / SIGNING_KEY_ALIAS / SIGNING_KEY_PASSWORD
+./gradlew assembleRelease
+# -> app/build/outputs/apk/release/app-release.apk
 ```
+
+> 🔐 **Never commit** keystores (`*.jks`, `*.keystore`, `*.p12`), base64 copies or `keystore.properties` —
+> they are listed in `.gitignore`. Keep a private backup of the release keystore and its passwords:
+> losing it means future updates can no longer be signed as the same app.
 
 ## ✏️ Rename the app
 
@@ -114,6 +135,6 @@ cargo install cargo-ndk
 - جستجوی زنده و بازگشتی با قابلیت لغو، وایلدکارد `*.pdf` و تطبیق فازی
 - ساخت پوشه/فایل، تغییر نام، حذف، کپی، انتقال (rename اتمیک + fallback بین درایوها)، انتخاب چندگانه و کلیپ‌بورد
 - نمایش تجزیه‌ی فضای ذخیره‌سازی بر اساس دسته‌بندی (عکس، ویدیو، صدا، سند، آرشیو، اپ، کد، سایر)
-- گردش‌کار GitHub Actions برای تست Rust، ساخت `.so` با `cargo-ndk` و ساخت خودکار APK دیباگ
+- گردش‌کار GitHub Actions برای تست Rust، ساخت `.so` با `cargo-ndk`، ساخت APK و انتشار **ریلیز امضاشده** روی تگ‌های `v*`
 
-برای ساخت: کافی است در تب Actions ورک‌فلو **Build Debug APK** را اجرا کنید (یا `./gradlew assembleDebug` پس از اجرای `scripts/build-rust.sh`).
+برای ساخت: کافی است در تب Actions ورک‌فلو **Build & Release APK** را اجرا کنید، تگ `v*` را push کنید (مثلاً `v0.1.0`)، یا محلی `./gradlew assembleDebug` / `./gradlew assembleRelease` را پس از اجرای `scripts/build-rust.sh` بزنید.
