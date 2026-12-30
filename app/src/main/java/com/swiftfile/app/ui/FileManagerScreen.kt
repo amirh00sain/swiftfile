@@ -32,7 +32,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Add
 import androidx.compose.material.icons.rounded.Android
-import androidx.compose.material.icons.rounded.ArrowBack
+import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.rounded.ArrowDownward
 import androidx.compose.material.icons.rounded.ArrowUpward
 import androidx.compose.material.icons.rounded.Audiotrack
@@ -54,10 +54,10 @@ import androidx.compose.material.icons.rounded.FolderOff
 import androidx.compose.material.icons.rounded.FolderOpen
 import androidx.compose.material.icons.rounded.FolderZip
 import androidx.compose.material.icons.rounded.Image
-import androidx.compose.material.icons.rounded.InsertDriveFile
+import androidx.compose.material.icons.automirrored.rounded.InsertDriveFile
 import androidx.compose.material.icons.rounded.MoreVert
 import androidx.compose.material.icons.rounded.Movie
-import androidx.compose.material.icons.rounded.NoteAdd
+import androidx.compose.material.icons.automirrored.rounded.NoteAdd
 import androidx.compose.material.icons.rounded.PhoneAndroid
 import androidx.compose.material.icons.rounded.PieChart
 import androidx.compose.material.icons.rounded.Refresh
@@ -65,7 +65,7 @@ import androidx.compose.material.icons.rounded.Search
 import androidx.compose.material.icons.rounded.SearchOff
 import androidx.compose.material.icons.rounded.SelectAll
 import androidx.compose.material.icons.rounded.Share
-import androidx.compose.material.icons.rounded.Sort
+import androidx.compose.material.icons.automirrored.rounded.Sort
 import androidx.compose.material.icons.rounded.Visibility
 import androidx.compose.material.icons.rounded.VisibilityOff
 import androidx.compose.material3.AlertDialog
@@ -166,7 +166,7 @@ private fun categoryIcon(key: String): ImageVector = when (key) {
     "archives" -> Icons.Rounded.FolderZip
     "apps" -> Icons.Rounded.Android
     "code" -> Icons.Rounded.Code
-    else -> Icons.Rounded.InsertDriveFile
+    else -> Icons.AutoMirrored.Rounded.InsertDriveFile
 }
 
 @Composable
@@ -351,7 +351,7 @@ fun FileManagerScreen(
                             )
                             DropdownMenuItem(
                                 text = { Text("New file") },
-                                leadingIcon = { Icon(Icons.Rounded.NoteAdd, contentDescription = null) },
+                                leadingIcon = { Icon(Icons.AutoMirrored.Rounded.NoteAdd, contentDescription = null) },
                                 onClick = {
                                     fabMenuOpen = false
                                     dialog = SwiftFileDialog.NewFile
@@ -528,7 +528,7 @@ private fun MainTopBar(
         navigationIcon = {
             if (canGoUp) {
                 IconButton(onClick = onUp) {
-                    Icon(Icons.Rounded.ArrowBack, contentDescription = "Up one folder")
+                    Icon(Icons.AutoMirrored.Rounded.ArrowBack, contentDescription = "Up one folder")
                 }
             }
         },
@@ -538,7 +538,7 @@ private fun MainTopBar(
             }
             Box {
                 IconButton(onClick = { sortMenuOpen = true }) {
-                    Icon(Icons.Rounded.Sort, contentDescription = "Sort")
+                    Icon(Icons.AutoMirrored.Rounded.Sort, contentDescription = "Sort")
                 }
                 DropdownMenu(expanded = sortMenuOpen, onDismissRequest = { sortMenuOpen = false }) {
                     SortField.entries.forEach { field ->
@@ -667,7 +667,7 @@ private fun SearchTopBar(
                     },
                     leadingIcon = {
                         IconButton(onClick = onClose) {
-                            Icon(Icons.Rounded.ArrowBack, contentDescription = "Close search")
+                            Icon(Icons.AutoMirrored.Rounded.ArrowBack, contentDescription = "Close search")
                         }
                     },
                     trailingIcon = {
@@ -811,7 +811,7 @@ private fun BreadcrumbRow(
                     },
                     leadingIcon = {
                         Icon(
-                            Icons.Rounded.Sort,
+                            Icons.AutoMirrored.Rounded.Sort,
                             contentDescription = null,
                             modifier = Modifier.size(AssistChipDefaults.IconSize),
                         )

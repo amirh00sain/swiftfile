@@ -26,3 +26,7 @@ app/src/main/jniLibs/
 .local/
 zig/
 zig-out/
+
+# JVM crash logs
+hs_err_pid*.log
+replay_pid*.log
