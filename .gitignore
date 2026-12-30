@@ -1,0 +1,28 @@
+# Rust build output
+rust-core/target/
+**/*.rs.bk
+
+# Android / Gradle build output
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Generated native libraries (built by CI / scripts/build-rust.sh)
+app/src/main/jniLibs/
+
+# Local toolchains used only for verification — never commit
+.rustup/
+.cargo/
+.local/
+zig/
+zig-out/

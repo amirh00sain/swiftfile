@@ -1,0 +1,26 @@
+[package]
+name = "swiftfile_core"
+version = "0.1.0"
+edition = "2021"
+description = "Fast Rust core for the SwiftFile Android file manager"
+license = "MIT"
+repository = "https://github.com/your-name/swiftfile"
+publish = false
+
+[lib]
+name = "swiftfile_core"
+# cdylib -> libswiftfile_core.so loaded by the Android app through JNI
+# lib    -> used by the Rust unit tests (`cargo test`)
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+jni = "0.21"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = "symbols"

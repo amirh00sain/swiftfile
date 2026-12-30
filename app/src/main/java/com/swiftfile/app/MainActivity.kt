@@ -1,0 +1,18 @@
+package com.swiftfile.app
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import com.swiftfile.app.ui.SwiftFileApp
+
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        // Edge-to-edge so Material 3 surfaces draw behind the system bars.
+        enableEdgeToEdge()
+        setContent {
+            SwiftFileApp()
+        }
+    }
+}

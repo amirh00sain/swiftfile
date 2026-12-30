@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SwiftFile</string>
+    <string name="permission_title">SwiftFile needs file access</string>
+    <string name="permission_body">To browse and manage files on this device, allow SwiftFile to access all files. Your files stay on your device — nothing is uploaded.</string>
+    <string name="permission_allow">Allow access</string>
+    <string name="permission_refresh">I\'ve granted access — refresh</string>
+</resources>
