@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 772" width="1200" height="772" role="img" aria-label="features.svg">
+<defs>
+
+<linearGradient id="f-bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#07080D"/><stop offset="0.55" stop-color="#0A0A13"/><stop offset="1" stop-color="#060A10"/>
+</linearGradient>
+<radialGradient id="f-gl1" cx="0.10" cy="0.05" r="0.55">
+  <stop offset="0" stop-color="#F97316" stop-opacity="0.20"/><stop offset="1" stop-color="#F97316" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="f-gl2" cx="0.9" cy="0.1" r="0.55">
+  <stop offset="0" stop-color="#14B8A6" stop-opacity="0.18"/><stop offset="1" stop-color="#14B8A6" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="f-gl3" cx="0.78" cy="1.0" r="0.55">
+  <stop offset="0" stop-color="#818CF8" stop-opacity="0.18"/><stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="f-card" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#14151F"/><stop offset="1" stop-color="#0B0C12"/>
+</linearGradient>
+<clipPath id="f-clip"><rect width="1200" height="772" rx="30"/></clipPath>
+
+<linearGradient id="f-t0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF8A3D"/><stop offset="1" stop-color="#F97316"/></linearGradient>
+<linearGradient id="f-t0-t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF8A3D" stop-opacity="0.14"/><stop offset="1" stop-color="#FF8A3D" stop-opacity="0"/></linearGradient>
+
+<linearGradient id="f-t1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34D399"/><stop offset="1" stop-color="#14B8A6"/></linearGradient>
+<linearGradient id="f-t1-t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34D399" stop-opacity="0.14"/><stop offset="1" stop-color="#34D399" stop-opacity="0"/></linearGradient>
+
+<linearGradient id="f-t2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#818CF8"/><stop offset="1" stop-color="#6366F1"/></linearGradient>
+<linearGradient id="f-t2-t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#818CF8" stop-opacity="0.14"/><stop offset="1" stop-color="#818CF8" stop-opacity="0"/></linearGradient>
+
+<linearGradient id="f-t3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A78BFA"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+<linearGradient id="f-t3-t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A78BFA" stop-opacity="0.14"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/></linearGradient>
+
+<linearGradient id="f-t4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14B8A6"/><stop offset="1" stop-color="#0EA5E9"/></linearGradient>
+<linearGradient id="f-t4-t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14B8A6" stop-opacity="0.14"/><stop offset="1" stop-color="#14B8A6" stop-opacity="0"/></linearGradient>
+
+<linearGradient id="f-t5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBBF24"/><stop offset="1" stop-color="#F59E0B"/></linearGradient>
+<linearGradient id="f-t5-t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBBF24" stop-opacity="0.14"/><stop offset="1" stop-color="#FBBF24" stop-opacity="0"/></linearGradient>
+
+</defs>
+<g clip-path="url(#f-clip)">
+<rect x="0.00" y="0.00" width="1200.00" height="772.00" rx="0" fill="url(#f-bg)" />
+<rect x="0.00" y="0.00" width="1200.00" height="772.00" rx="0" fill="url(#f-gl1)" />
+<rect x="0.00" y="0.00" width="1200.00" height="772.00" rx="0" fill="url(#f-gl2)" />
+<rect x="0.00" y="0.00" width="1200.00" height="772.00" rx="0" fill="url(#f-gl3)" />
+<rect x="64.00" y="50.00" width="137.98" height="34.00" rx="17" fill="#FFFFFF" opacity="0.06" />
+<rect x="64.00" y="50.00" width="137.98" height="34.00" rx="17" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.18" />
+<circle cx="84.00" cy="67.00" r="3.60" fill="#F97316" />
+<text x="96.00" y="72.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="14" font-weight="700" fill="#EDEDF4" text-anchor="start" letter-spacing="3.0" >FEATURES</text>
+<text x="64.00" y="140.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="46" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.8" >Everything a file manager should be</text>
+<text x="64.00" y="180.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="22" font-weight="400" fill="#A2A4B4" text-anchor="start" letter-spacing="0.0" >Small touches that make daily file chores feel effortless.</text>
+<rect x="64.00" y="214.00" width="341.33" height="248.00" rx="24" fill="url(#f-card)" stroke="#252837" stroke-width="1.2" />
+<rect x="65.0" y="215.0" width="339.3" height="150" rx="23" fill="url(#f-t0-t)"/>
+<rect x="90.00" y="240.00" width="56.00" height="56.00" rx="17" fill="url(#f-t0)" />
+<rect x="90.00" y="240.00" width="56.00" height="56.00" rx="17" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.2" />
+<g transform="translate(105.50,255.50) scale(1.0416666666666667)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2.5 5.5 13.2h5.4l-.9 8.3 8.5-11.2h-5.6z"/></g>
+<text x="379.33" y="262.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="15" font-weight="700" fill="#63677D" text-anchor="end" letter-spacing="1.5" >01</text>
+<text x="90.00" y="336.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="25" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.3" >Browse at a blink</text>
+<text x="90.00" y="372.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A8AABA" text-anchor="start" letter-spacing="0.05" >Folders open instantly on a lean</text>
+<text x="90.00" y="399.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A8AABA" text-anchor="start" letter-spacing="0.05" >Rust engine, sorted your way —</text>
+<text x="90.00" y="426.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A8AABA" text-anchor="start" letter-spacing="0.05" >folders first.</text>
+<rect x="429.33" y="214.00" width="341.33" height="248.00" rx="24" fill="url(#f-card)" stroke="#252837" stroke-width="1.2" />
+<rect x="430.3" y="215.0" width="339.3" height="150" rx="23" fill="url(#f-t1-t)"/>
+<rect x="455.33" y="240.00" width="56.00" height="56.00" rx="17" fill="url(#f-t1)" />
+<rect x="455.33" y="240.00" width="56.00" height="56.00" rx="17" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.2" />
+<g transform="translate(470.83,255.50) scale(1.0416666666666667)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.3"/><path d="m15.4 15.4 5 5"/></g>
+<text x="744.67" y="262.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="15" font-weight="700" fill="#63677D" text-anchor="end" letter-spacing="1.5" >02</text>
+<text x="455.33" y="336.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="25" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.3" >Search as you type</text>
+<text x="455.33" y="372.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A8AABA" text-anchor="start" letter-spacing="0.05" >Search every subfolder live —</text>
+<text x="455.33" y="399.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A8AABA" text-anchor="start" letter-spacing="0.05" >mix words, try *.pdf, even</text>
+<text x="455.33" y="426.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A8AABA" text-anchor="start" letter-spacing="0.05" >misspell a bit.</text>
+<rect x="794.67" y="214.00" width="341.33" height="248.00" rx="24" fill="url(#f-card)" stroke="#252837" stroke-width="1.2" />
+<rect x="795.7" y="215.0" width="339.3" height="150" rx="23" fill="url(#f-t2-t)"/>
+<rect x="820.67" y="240.00" width="56.00" height="56.00" rx="17" fill="url(#f-t2)" />
+<rect x="820.67" y="240.00" width="56.00" height="56.00" rx="17" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.2" />
+<g transform="translate(836.17,255.50) scale(1.0416666666666667)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="8.5" y="8.5" width="11" height="11" rx="2.5"/><path d="M15.5 8.5V6.5a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2"/></g>
+<text x="1110.00" y="262.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="15" font-weight="700" fill="#63677D" text-anchor="end" letter-spacing="1.5" >03</text>
+<text x="820.67" y="336.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="25" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.3" >Every file chore, done</text>
+<text x="820.67" y="372.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A8AABA" text-anchor="start" letter-spacing="0.05" >New folder, rename, delete, copy,</text>
+<text x="820.67" y="399.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A8AABA" text-anchor="start" letter-spacing="0.05" >move — plus multi-select and</text>
+<text x="820.67" y="426.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A8AABA" text-anchor="start" letter-spacing="0.05" >quick share.</text>
+<rect x="64.00" y="486.00" width="341.33" height="248.00" rx="24" fill="url(#f-card)" stroke="#252837" stroke-width="1.2" />
+<rect x="65.0" y="487.0" width="339.3" height="150" rx="23" fill="url(#f-t3-t)"/>
+<rect x="90.00" y="512.00" width="56.00" height="56.00" rx="17" fill="url(#f-t3)" />
+<rect x="90.00" y="512.00" width="56.00" height="56.00" rx="17" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.2" />
+<g transform="translate(105.50,527.50) scale(1.0416666666666667)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9h-9z"/><path d="M14.6 3.4A9 9 0 0 1 20.6 9.4h-6z"/></g>
+<text x="379.33" y="534.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="15" font-weight="700" fill="#63677D" text-anchor="end" letter-spacing="1.5" >04</text>
+<text x="90.00" y="608.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="25" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.3" >See where space goes</text>
+<text x="90.00" y="644.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A8AABA" text-anchor="start" letter-spacing="0.05" >Total size, bars by file type,</text>
+<text x="90.00" y="671.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A8AABA" text-anchor="start" letter-spacing="0.05" >biggest folders and largest files</text>
+<text x="90.00" y="698.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A8AABA" text-anchor="start" letter-spacing="0.05" >— all in one scan.</text>
+<rect x="429.33" y="486.00" width="341.33" height="248.00" rx="24" fill="url(#f-card)" stroke="#252837" stroke-width="1.2" />
+<rect x="430.3" y="487.0" width="339.3" height="150" rx="23" fill="url(#f-t4-t)"/>
+<rect x="455.33" y="512.00" width="56.00" height="56.00" rx="17" fill="url(#f-t4)" />
+<rect x="455.33" y="512.00" width="56.00" height="56.00" rx="17" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.2" />
+<g transform="translate(470.83,527.50) scale(1.0416666666666667)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 0 0 0 18c1.5 0 2.5-1 2.5-2.2 0-.6-.2-1.1-.5-1.5-.3-.4-.5-.9-.5-1.4 0-1.2 1-2.2 2.2-2.2H18a3 3 0 0 0 3-3c0-4.3-4-7.7-9-7.7z"/><circle cx="7.4" cy="11.6" r="1"/><circle cx="10.4" cy="7.6" r="1"/><circle cx="15" cy="8" r="1"/></g>
+<circle cx="478.54" cy="539.58" r="1.90" fill="#FFFFFF" />
+<circle cx="481.67" cy="535.42" r="1.90" fill="#FFFFFF" />
+<circle cx="486.46" cy="535.83" r="1.90" fill="#FFFFFF" />
+<text x="744.67" y="534.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="15" font-weight="700" fill="#63677D" text-anchor="end" letter-spacing="1.5" >05</text>
+<text x="455.33" y="608.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="25" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.3" >Material You, your way</text>
+<text x="455.33" y="644.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A8AABA" text-anchor="start" letter-spacing="0.05" >Wallpaper colors on Android 12+,</text>
+<text x="455.33" y="671.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A8AABA" text-anchor="start" letter-spacing="0.05" >light or dark themes, a</text>
+<text x="455.33" y="698.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A8AABA" text-anchor="start" letter-spacing="0.05" >hidden-files toggle.</text>
+<rect x="794.67" y="486.00" width="341.33" height="248.00" rx="24" fill="url(#f-card)" stroke="#252837" stroke-width="1.2" />
+<rect x="795.7" y="487.0" width="339.3" height="150" rx="23" fill="url(#f-t5-t)"/>
+<rect x="820.67" y="512.00" width="56.00" height="56.00" rx="17" fill="url(#f-t5)" />
+<rect x="820.67" y="512.00" width="56.00" height="56.00" rx="17" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.2" />
+<g transform="translate(836.17,527.50) scale(1.0416666666666667)" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5.2c0 4.4 2.9 7.6 7 9.8 4.1-2.2 7-5.4 7-9.8V6z"/><path d="m9 12 2.2 2.2L15.2 10"/></g>
+<text x="1110.00" y="534.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="15" font-weight="700" fill="#63677D" text-anchor="end" letter-spacing="1.5" >06</text>
+<text x="820.67" y="608.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="25" font-weight="700" fill="#FFFFFF" text-anchor="start" letter-spacing="-0.3" >Small, signed, private</text>
+<text x="820.67" y="644.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A8AABA" text-anchor="start" letter-spacing="0.05" >The signed v0.1.0 APK is only</text>
+<text x="820.67" y="671.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A8AABA" text-anchor="start" letter-spacing="0.05" >11.6 MB — and your files never</text>
+<text x="820.67" y="698.00" font-family="'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="18.5" font-weight="400" fill="#A8AABA" text-anchor="start" letter-spacing="0.05" >leave your phone.</text>
+</g>
+</svg>
